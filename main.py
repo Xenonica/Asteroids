@@ -1,10 +1,10 @@
-from asteroidfield import AsteroidField
-from asteroid import Asteroid
-from player import Player
-from shot import Shot
+from game.asteroidfield import AsteroidField
+from game.asteroid import Asteroid
+from game.player import Player
+from game.shot import Shot
 import pygame
-from constants import SCREEN_HEIGHT, SCREEN_WIDTH
-from logger import log_state, log_event
+from utils.constants import SCREEN_HEIGHT, SCREEN_WIDTH
+from utils.logger import log_state, log_event
 import sys
 
 

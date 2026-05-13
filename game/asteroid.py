@@ -1,7 +1,7 @@
 import random
-from logger import log_event
-from constants import ASTEROID_MIN_RADIUS, LINE_WIDTH
-from circleshape import CircleShape
+from utils.logger import log_event
+from utils.constants import ASTEROID_MIN_RADIUS, LINE_WIDTH
+from game.circleshape import CircleShape
 import pygame
 
 
